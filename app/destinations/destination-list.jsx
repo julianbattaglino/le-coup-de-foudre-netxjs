@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, ViewTransition } from "react";
 import CatalogFilters from "../components/catalog-filters";
 
 const travelStyles = [
@@ -26,13 +26,16 @@ const stylesByDestination = {
   provence: ["countryside", "wine"],
   "saint-tropez": ["coast"],
   "french-riviera": ["coast", "city"],
+  "atlantic-patagonia": ["coast", "mountains"],
+  mendoza: ["wine", "mountains"],
+  "patagonia-san-martin": ["mountains", "countryside"],
+  "perito-moreno": ["mountains"],
+  "jose-ignacio": ["coast"],
   "buenos-aires": ["city"],
   pampa: ["countryside"],
-  mendoza: ["wine", "mountains"],
   salta: ["mountains", "countryside"],
   "patagonia-andina": ["mountains"],
   "patagonia-atlantica": ["coast", "mountains"],
-  "jose-ignacio": ["coast"],
 };
 
 export default function DestinationList({ destinations }) {
@@ -51,10 +54,12 @@ export default function DestinationList({ destinations }) {
     const query = search.trim().toLocaleLowerCase();
 
     return destinations.filter((destination) => {
+      if (!destination.proposal?.days?.length) return false;
+
       const matchesCountry = country === "all" || destination.countrySlug === country;
       const matchesStyle =
         travelStyle === "all" || stylesByDestination[destination.slug]?.includes(travelStyle);
-      const searchableText = [destination.title, destination.country, destination.extract]
+      const searchableText = [destination.title, destination.country, destination.seo?.description]
         .join(" ")
         .toLocaleLowerCase();
 
@@ -103,31 +108,39 @@ export default function DestinationList({ destinations }) {
 
         {filteredDestinations.length ? (
           <div className="destinations-grid">
-            {filteredDestinations.map((destination, index) => (
+            {filteredDestinations.map((destination, index) => {
+              const coverImage = destination.proposal?.days?.[0]?.image;
+
+              return (
               <article className="experience experience--garden destinations-card" data-aos="fade-up" data-aos-delay={(index % 3) * 90} key={`${destination.countrySlug}/${destination.slug}`}>
                 <Link
                   className="destinations-card__link"
                   href={`/destinations/${destination.countrySlug}/${destination.slug}`}
+                  prefetch={true}
+                  transitionTypes={["nav-forward"]}
                   aria-label={`Explore ${destination.title}, ${destination.country}`}
                 >
-                  <figure className="home2-hero__image destinations-card__image">
-                    <div className="destinations-card__media">
-                      <Image
-                        src={destination.banner.image}
-                        alt={destination.banner.alt}
-                        fill
-                        sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw"
-                        unoptimized
-                      />
-                    </div>
-                  </figure>
+                  <ViewTransition name={`destination-${destination.slug}`} share="destination-morph" default="none">
+                    <figure className="home2-hero__image destinations-card__image">
+                      <div className="destinations-card__media">
+                        <Image
+                          src={coverImage}
+                          alt={`${destination.title} proposal`}
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw"
+                          unoptimized
+                        />
+                      </div>
+                    </figure>
+                  </ViewTransition>
                   <div className="experience__caption destinations-card__caption">
                     <h2>{destination.title}</h2>
                     <span>{destination.country}</span>
                   </div>
                 </Link>
               </article>
-            ))}
+              );
+            })}
           </div>
         ) : (
           <div className="destinations-empty">

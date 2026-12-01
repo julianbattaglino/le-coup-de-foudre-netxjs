@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { ViewTransition } from "react";
 import destinationsData from "../../../../data/destinations.json";
 import HeaderFullScreen2 from "../../../components/full-screen-header2";
 import FooterSecondary from "../../../components/footer-secondary";
@@ -114,12 +115,25 @@ function ProposalDay({ day }) {
   );
 }
 
-function ProposalReplica({ proposal }) {
+function DestinationBreadcrumb({ destination }) {
+  return (
+    <nav className="destination-breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><Link href="/destinations" transitionTypes={["nav-back"]}>Destinations</Link></li>
+        <li>{destination.country}</li>
+        <li aria-current="page">{destination.title}</li>
+      </ol>
+    </nav>
+  );
+}
+
+function ProposalReplica({ proposal, destination }) {
   const isCompactGlance = !proposal.atAGlance.party && !proposal.atAGlance.stay;
   const hasSleepColumn = proposal.days.some((day) => day.sleep);
 
   return (
     <main className="itinerary-proposal">
+      <DestinationBreadcrumb destination={destination} />
       <section className="itinerary-cover" aria-labelledby="itinerary-cover-title">
         <div className="itinerary-cover__copy">
           <p>{proposal.cover.brand}</p><p>{proposal.cover.agency}</p>
@@ -159,25 +173,21 @@ function ProposalReplica({ proposal }) {
 function JourneyHero({ data, journey }) {
   return (
     <header className="journey-hero">
-      <nav className="destination-breadcrumb" aria-label="Breadcrumb">
-        <ol>
-          <li><Link href="/destinations">All destinations</Link></li>
-          <li>{data.country}</li>
-          <li aria-current="page">{data.title}</li>
-        </ol>
-      </nav>
+      <DestinationBreadcrumb destination={data} />
       <div className="journey-hero__grid">
         <div className="journey-hero__intro" data-aos="fade-up">
           <p className="journey-hero__location">{data.country}</p>
           <h1>{data.title}</h1>
           <p>{data.quote}</p>
         </div>
-        <div
-          className="journey-hero__image"
-          role="img"
-          aria-label={data.banner.alt}
-          style={{ backgroundImage: `url("${data.banner.image}")` }}
-        />
+        <ViewTransition name={`destination-${data.slug}`} share="destination-morph" default="none">
+          <div
+            className="journey-hero__image"
+            role="img"
+            aria-label={data.banner.alt}
+            style={{ backgroundImage: `url("${data.banner.image}")` }}
+          />
+        </ViewTransition>
       </div>
       <div className="journey-hero__note" data-aos="fade-up">
         <p>{journey.rhythm}</p>
@@ -281,7 +291,7 @@ export default async function DestinationPage({ params }) {
         <div id="top">
           <HeaderFullScreen2 />
           <DestinationNavigation items={proposalNavigation} />
-          <ProposalReplica proposal={destination.proposal} />
+          <ProposalReplica proposal={destination.proposal} destination={destination} />
           <FooterSecondary />
         </div>
       </ScrollMotion>
