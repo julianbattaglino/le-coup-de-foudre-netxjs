@@ -1,5 +1,6 @@
 import BrandMark from "./brand-mark";
 import NewsletterForm from "./newsletter-form";
+import Link from "next/link";
 
 export default function FooterSecondary() {
   return (
@@ -30,10 +31,10 @@ export default function FooterSecondary() {
 
       <nav className="home3-footer__column" aria-label="Destinations">
         <span>Destinations</span>
-        <a href="/destinations/france/paris">Paris</a>
-        <a href="/destinations/argentina/patagonia-andina">Patagonia</a>
-        <a href="/destinations/france/normandy">Normandy</a>
-        <a href="/destinations">All destinations</a>
+        <Link href="/destinations/france/paris" transitionTypes={["nav-forward"]}>Paris</Link>
+        <Link href="/destinations/argentina/patagonia-andina" transitionTypes={["nav-forward"]}>Patagonia</Link>
+        <Link href="/destinations/france/normandy" transitionTypes={["nav-forward"]}>Normandy</Link>
+        <Link href="/destinations">All destinations</Link>
       </nav>
 
       <div className="home3-footer__column">
@@ -44,7 +45,7 @@ export default function FooterSecondary() {
         <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
           Instagram
         </a>
-        <a href="/contact-us">Contact</a>
+        <Link href="/contact-us">Contact</Link>
       </div>
 
       <div className="home3-footer__newsletter">

@@ -42,6 +42,33 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Route transitions: a quiet fade for lateral navigation and depth for destination details. */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-old(root) { display: none; }
+::view-transition-new(root) { animation: none; }
+::view-transition-group(site-header) { animation: none; z-index: 100; }
+::view-transition-old(site-header) { display: none; }
+::view-transition-new(site-header) { animation: none; }
+::view-transition-old(.page-exit) { animation: 140ms ease-in both page-fade-out; }
+::view-transition-new(.page-enter) { animation: 240ms var(--ease-out) 70ms both page-fade-in; }
+::view-transition-old(.nav-forward),
+::view-transition-old(.nav-back) { animation: 150ms ease-in both page-fade-out, 360ms var(--ease-out) both page-slide-out; }
+::view-transition-new(.nav-forward),
+::view-transition-new(.nav-back) { animation: 220ms var(--ease-out) 110ms both page-fade-in, 420ms var(--ease-out) both page-slide-in; }
+::view-transition-old(.nav-forward) { --view-transition-offset: -56px; }
+::view-transition-new(.nav-forward) { --view-transition-offset: 56px; }
+::view-transition-old(.nav-back) { --view-transition-offset: 56px; }
+::view-transition-new(.nav-back) { --view-transition-offset: -56px; }
+::view-transition-group(.destination-morph) { animation-duration: 420ms; }
+::view-transition-image-pair(.destination-morph) { animation-name: destination-morph-soften; }
+@keyframes page-fade-out { to { opacity: 0; } }
+@keyframes page-fade-in { from { opacity: 0; } }
+@keyframes page-slide-out { to { translate: var(--view-transition-offset); } }
+@keyframes page-slide-in { from { translate: var(--view-transition-offset); } to { translate: 0; } }
+@keyframes destination-morph-soften { 35% { filter: blur(2px); } }
+
 /* Text is allowed to occupy its available space; media and layout containers retain their own bounds. */
 :where(h1, h2, h3, h4, h5, h6, p, span, em, strong, small, dt, dd, li, a, label, legend) {
 }
@@ -330,6 +357,13 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+  }
+
   .home-texts-slider__number,
   .home-texts-slider__bullets button {
     animation: none;
@@ -2020,23 +2054,6 @@ img {
 .journey-page {
   overflow: clip;
 }
-.destinations-map-link {
-  position: absolute;
-  z-index: 2;
-  top: 6.1rem;
-  right: var(--page-gutter);
-}
-.destinations-map-link a {
-  color: var(--navy);
-  font-family: var(--sans);
-  font-size: 0.62rem;
-  letter-spacing: 0.12em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-.destinations-map-link a span {
-  color: var(--gold);
-}
 .journey-map__hero {
   display: flex;
   align-items: center;
@@ -2441,11 +2458,6 @@ img {
   }
 }
 @media (max-width: 600px) {
-  .destinations-map-link {
-    position: static;
-    padding: 1.25rem var(--page-gutter) 0;
-    background: var(--paper);
-  }
   .journey-map__hero {
     min-height: min(36rem, calc(100svh - 4.75rem));
     padding-block: 4.5rem;
@@ -4890,6 +4902,10 @@ body.menu-is-open {
 .itinerary-proposal p {
   margin-top: 0;
 }
+.itinerary-proposal > .destination-breadcrumb {
+  margin: 0;
+  padding: 1rem clamp(1.5rem, 6vw, 6rem);
+}
 .itinerary-cover,
 .itinerary-curators,
 .itinerary-glance,
@@ -6092,6 +6108,13 @@ body.menu-is-open {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+  }
+
   .destination-motion [data-aos] {
     opacity: 1 !important;
     transform: none !important;

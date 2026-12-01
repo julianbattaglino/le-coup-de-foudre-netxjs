@@ -1,4 +1,5 @@
 import HomeHeader from "./components/full-screen-header2";
+import Link from "next/link";
 import FooterSecondary from "./components/footer-secondary";
 import ScrollMotion from "./components/scroll-motion";
 import HomeTextsExperienceSlider from "./components/home-texts/experience-slider";
@@ -94,9 +95,9 @@ export default function HomeTextsPage() {
               boutiques and showrooms to the finest vintage. Our guests get our
               personal list of things to do, and the reservations to go with it.
             </p>
-            <a className="text-link text-link--light" href="/destinations">
+            <Link className="text-link text-link--light" href="/destinations">
               Discover the apartments <span>↗</span>
-            </a>
+            </Link>
           </div>
           <div className="editorial-feature__image editorial-reveal">
             <Image
@@ -137,9 +138,9 @@ export default function HomeTextsPage() {
               and Normandy. Wherever we take you, we know the people behind
               every door we open.
             </p>
-            <a className="text-link" href="/destinations">
+            <Link className="text-link" href="/destinations">
               Discover France <span>↗</span>
-            </a>
+            </Link>
           </div>
         </section>
 
@@ -164,12 +165,13 @@ export default function HomeTextsPage() {
               Patagonia and the North of Argentina, with an escape to José
               Ignacio, in Uruguay.
             </p>
-            <a
+            <Link
               className="button button--light"
               href="/destinations/argentina/patagonia-andina"
+              transitionTypes={["nav-forward"]}
             >
               Discover Argentina
-            </a>
+            </Link>
           </div>
         </section>
 
@@ -180,9 +182,9 @@ export default function HomeTextsPage() {
             Paris · Provence · The Riviera · Champagne · Burgundy · Bordeaux
           </p>
           <h2>Where we take you</h2>
-          <a className="button" href="/destinations">
+          <Link className="button" href="/destinations">
             See all destinations
-          </a>
+          </Link>
         </section>
       </main>
       <FooterSecondary />

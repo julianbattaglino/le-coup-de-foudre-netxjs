@@ -37,13 +37,13 @@ export default function HeaderFullScreen2() {
   const closeMenu = () => setIsOpen(false);
   const homeAnchor = (id) => `/#${id}`;
   const primaryLinks = [
-    ["Experiences", "/home-texts#experiences"],
-    ["Hospitality", "/home-texts#hospitality"],
-    ["Destinations", "/home-texts#france"],
+    ["Experiences", "/experiences"],
+    ["Hospitality", "/hospitality"],
+    ["Destinations", "/destinations"],
   ];
 
   return (
-    <header className={`fullscreen-header2${isScrolled ? " is-scrolled" : ""}`}>
+    <header className={`fullscreen-header2${isScrolled ? " is-scrolled" : ""}`} style={{ viewTransitionName: "site-header" }}>
       <div className="fullscreen-header2__bar">
         <div className="fullscreen-header2__brand-lockup">
           <Image className="fullscreen-header2__brand-seal" src="/images/logo-black.png" alt="Le Coup de Foudre seal" width={48} height={48} priority />

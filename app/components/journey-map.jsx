@@ -620,7 +620,7 @@ export default function JourneyMap({ sourceMode = "remote" }) {
             <div className="journey-map__place">
               <span>{selected.region}</span>
               <strong>{selected.title}</strong>
-              <Link href={`/destinations/${countrySlug}/${activeStop}`}>
+              <Link href={`/destinations/${countrySlug}/${activeStop}`} transitionTypes={["nav-forward"]} prefetch={true}>
                 Discover this destination <i aria-hidden="true">↗</i>
               </Link>
             </div>
