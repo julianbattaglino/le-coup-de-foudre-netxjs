@@ -1,6 +1,9 @@
 import BrandMark from "./brand-mark";
 import NewsletterForm from "./newsletter-form";
 import Link from "next/link";
+import experiencesData from "../../data/experiences.json";
+
+const featuredExperiences = experiencesData.experiences.slice(0, 4);
 
 export default function FooterMain() {
   return (
@@ -23,10 +26,16 @@ export default function FooterMain() {
 
       <nav className="home3-footer__column" aria-label="Curated experiences">
         <span>Curated Experiences</span>
-        <a href="/#journeys">Private Journeys</a>
-        <a href="/#journeys">Gatherings</a>
-        <a href="/#journeys">Collective Journeys</a>
-        <a href="/#maison">The Maison</a>
+        {featuredExperiences.map((experience) => (
+          <Link
+            href={`/experiences/${experience.slug}`}
+            key={experience.slug}
+            transitionTypes={["nav-forward"]}
+          >
+            {experience.title}
+          </Link>
+        ))}
+        <Link href="/experiences">All experiences</Link>
       </nav>
 
       <nav className="home3-footer__column" aria-label="Destinations">
@@ -39,13 +48,14 @@ export default function FooterMain() {
 
       <div className="home3-footer__column">
         <span>Dispatch &amp; Reach</span>
-        <a href="mailto:contact@lecoupdefoudre-paris.com?subject=Press%20inquiry">
+        <a href="/press" rel="noreferrer">
           Press
         </a>
         <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">
           Instagram
         </a>
         <Link href="/contact-us">Contact</Link>
+        <Link href="/newsletters">Newsletters</Link>
       </div>
 
       <div className="home3-footer__newsletter">

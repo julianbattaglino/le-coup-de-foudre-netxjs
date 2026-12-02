@@ -4,6 +4,7 @@ import FooterMain from "./components/footer-main";
 import ScrollMotion from "./components/scroll-motion";
 import HomeTextsExperienceSlider from "./components/home-texts/experience-slider";
 import Home3PressPreview from "./components/press-preview";
+import experiencesData from "../data/experiences.json";
 
 export const metadata = {
   title: "Bespoke experiences and hospitality in France | Le Coup de Foudre",
@@ -71,7 +72,7 @@ export default function HomeTextsPage() {
           </div>
         </section>
 
-        <HomeTextsExperienceSlider />
+        <HomeTextsExperienceSlider experiences={experiencesData.experiences} />
 
         <section
           className="editorial-feature editorial-feature--dark"
