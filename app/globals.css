@@ -374,7 +374,6 @@ body {
 .home-texts-slider .home3-slider__slide {
   width: auto;
 }
-.editorial-practices__visual,
 .editorial-feature__image,
 .founder__portrait,
 .about-hero__image {
@@ -382,7 +381,6 @@ body {
   min-height: 38rem;
   overflow: hidden;
 }
-.editorial-practices__visual img,
 .editorial-feature__image img,
 .founder__portrait img,
 .about-hero__image img {
@@ -598,13 +596,11 @@ body {
     width: 100%;
   }
   .editorial-intro,
-  .editorial-practices,
   .editorial-feature,
   .about-hero,
   .founder {
     grid-template-columns: 1fr;
   }
-  .editorial-practices__visual,
   .editorial-feature__image,
   .founder__portrait,
   .about-hero__image {
@@ -806,7 +802,6 @@ img {
 }
 
 
-.section-heading h2,
 .journeys h2,
 .maison h2,
 .request h2 {
@@ -1059,7 +1054,6 @@ img {
   }
 
 
-  .section-heading h2,
   .journeys h2,
   .maison h2,
   .request h2 {
@@ -2411,52 +2405,6 @@ img {
 
 
 
-.home2-request .field > span {
-  color: #77716a;
-  font-size: 0.51rem;
-}
-.home2-request .field input,
-.home2-request .field select,
-.home2-request .field textarea {
-  min-height: 36px;
-  border-bottom-color: rgba(27, 42, 74, 0.17);
-  color: var(--home2-navy);
-  font-size: 0.95rem;
-}
-.home2-request .field input::placeholder,
-.home2-request .field textarea::placeholder {
-  color: #96928c;
-}
-.home2-request .field select option {
-  background: var(--home2-paper);
-  color: var(--home2-navy);
-}
-.home2-request .request-form__submit .button {
-  min-width: 130px;
-  min-height: 38px;
-  border-color: var(--home2-navy);
-  background: var(--home2-navy);
-  color: var(--home2-paper);
-  font-size: 0.55rem;
-}
-.home2-request .request-form__submit .button:hover {
-  border-color: var(--home2-gold);
-  background: var(--home2-gold);
-  color: var(--home2-navy);
-}
-
-/* Footer Secondary */
-/* Footer Secondary: composición y navegación secundaria */
-.home2-footer__brand .home2-wordmark {
-  align-items: flex-start;
-  justify-self: start;
-  color: var(--home2-paper);
-  font-size: 0.98rem;
-}
-.home2-footer__brand .home2-wordmark small {
-  color: #d2bd92;
-}
-
 /* ===== Home3: footer de marca, contacto y newsletter ===== */
 .home3-footer {
   --home3-footer-ink: #dce4f4;
@@ -2720,9 +2668,6 @@ img {
   .home2-wordmark {
     font-size: 0.54rem;
   }
-}
-
-@media (prefers-reduced-motion: reduce) {
 }
 
 /* ===== Header Full Screen 2: navigation internationale et menu sticky ===== */
@@ -3498,10 +3443,6 @@ img {
 .destination-navigation a:focus-visible::after {
   transform: scaleX(1);
 }
-.destination-stay__copy .destination-eyebrow {
-  color: #d7bf91;
-}
-
 @media (max-width: 1200px) {
   .destination-navigation {
     top: 66px;
@@ -3527,8 +3468,7 @@ img {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .destination-navigation a::after,
-  .destination-tour__image-wrap img {
+  .destination-navigation a::after {
     transition: none;
   }
 }
