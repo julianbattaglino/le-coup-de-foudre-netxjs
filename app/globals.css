@@ -3,7 +3,27 @@
 @import "swiper/css/navigation";
 @import "swiper/css/pagination";
 
-/* ===== Tokens globales y estilos base ===== */
+/*
+ * GLOBAL STYLES / ESTILOS GLOBALES
+ *
+ * Page sections are labelled with their route below. Keep route-specific
+ * selectors inside the matching section; shared components stay in Shared.
+ * The existing source order is intentional where selectors build on a prior
+ * declaration, so these labels make ownership clear without changing cascade.
+ *
+ * 01. Shared foundation / Base compartida
+ * 02. Not found / 404
+ * 03. Newsletter archive /newsletters
+ * 04. Editorial home and About / and /about-us
+ * 05. Shared header, footer and forms
+ * 06. Contact /contact-us
+ * 07. Home /home and /
+ * 08. Destinations /destinations and /destinations/[country]/[slug]
+ * 09. Experiences /experiences and /experiences/[slug]
+ * 10. Press /press
+ */
+
+/* ===== 01. Shared foundation / Base compartida ===== */
 :root {
   color-scheme: light;
   --paper: #f9f8f5;
@@ -42,7 +62,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-/* ===== 404: the missing itinerary ===== */
+/* ===== 02. Not found / 404: The Missing Itinerary ===== */
 .not-found-page {
   min-height: 100svh;
   display: flex;
@@ -231,7 +251,7 @@ body {
 :where(h1, h2, h3, h4, h5, h6, p, span, em, strong, small, dt, dd, li, a, label, legend) {
 }
 
-/* ===== Newsletter archive: editorial Parisian gallery ===== */
+/* ===== 03. Newsletters /newsletters: Editorial archive ===== */
 .newsletters-page {
   background: var(--paper-warm);
 }
@@ -260,7 +280,7 @@ body {
   text-wrap: balance;
 }
 
-/* ===== Editorial routes: Home texts & About ===== */
+/* ===== 04. Home / and About /about-us: Editorial routes ===== */
 .editorial-page {
   overflow: clip;
 }
@@ -873,7 +893,7 @@ img {
   display: block;
 }
 
-/* ===== Header principal: Home ===== */
+/* ===== 05. Shared components: legacy site header ===== */
 .site-header {
   position: relative;
   z-index: 5;
@@ -885,7 +905,7 @@ img {
   background: var(--paper);
 }
 
-/* Wordmark compartido por los headers y los footers */
+/* Shared wordmark / Wordmark compartido por headers y footers */
 .brand-mark {
   display: flex;
   flex-direction: column;
@@ -976,7 +996,7 @@ img {
 }
 
 
-/* ===== Sección Experiences: Home ===== */
+/* Home /home: Experiences section */
 
 .experience {
   display: flex;
@@ -1037,7 +1057,7 @@ img {
   }
 }
 
-/* ===== Sección Journeys: Home ===== */
+/* Home /home: Journeys section */
 .journeys {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(20rem, 0.8fr);
@@ -1081,12 +1101,12 @@ img {
 
 
 
-/* ===== Sección Maison: Home ===== */
+/* Home /home: Maison section */
 .maison {
   background: var(--paper-warm);
 }
 
-/* ===== Sección Request y formulario compartido ===== */
+/* Shared request form / Formulario compartido */
 .request {
   display: grid;
   grid-template-columns: minmax(16rem, 0.75fr) minmax(0, 1.25fr);
@@ -1165,7 +1185,7 @@ img {
 
 
 
-/* ===== Footer Main ===== */
+/* Shared main footer / Footer principal */
 
 .brand-mark--inverse {
   align-items: flex-start;
@@ -1300,7 +1320,7 @@ img {
   }
 }
 
-/* ===== Contact ===== */
+/* ===== 06. Contact /contact-us ===== */
 .contact-page {
   overflow: clip;
   background: var(--paper);
@@ -1528,8 +1548,7 @@ img {
   }
 }
 
-/* ===== Journey map ===== */
-/* ===== Home: proposal-inspired editorial composition ===== */
+/* ===== 07. Home /home: Proposal-inspired editorial composition ===== */
 .home-proposal {
   --home-paper: #f4f0e8;
   --home-navy: #0c1d4a;
@@ -2565,7 +2584,7 @@ img {
 
 
 
-/* ===== Home3: footer de marca, contacto y newsletter ===== */
+/* Home /home and shared layout: brand footer, contact and newsletter */
 .home3-footer {
   --home3-footer-ink: #dce4f4;
   --home3-footer-muted: #d1d8e8;
@@ -2830,7 +2849,7 @@ img {
   }
 }
 
-/* ===== Header Full Screen 2: navigation internationale et menu sticky ===== */
+/* Shared navigation: full-screen menu and sticky header */
 .fullscreen-header2 {
   position: sticky;
   z-index: 30;
@@ -3258,7 +3277,7 @@ img {
   }
 }
 
-/* ===== Home3: animaciones y slider de Experiences ===== */
+/* Home /home: experiences slider and motion */
 .home3-slider {
   position: relative;
   padding: 0.25rem 0 0;
@@ -3492,7 +3511,7 @@ img {
   }
 }
 
-/* ===== Destination detail ===== */
+/* ===== 08. Destinations /destinations/[country]/[slug]: Detail ===== */
 .destination-page {
   overflow: clip;
   background: var(--paper);
@@ -3633,7 +3652,7 @@ img {
   }
 }
 
-/* ===== Journey proposal ===== */
+/* Destinations /destinations/[country]/[slug]: Journey proposal ===== */
 .itinerary-proposal {
   --itinerary-navy: #0c1d4a;
   --itinerary-paper: #f4f0e8;
@@ -4353,7 +4372,7 @@ img {
   }
 }
 
-/* ===== Destinations index ===== */
+/* Destinations /destinations: Index and filters ===== */
 .destination-motion {
   --aos-distance: 24px;
 }
@@ -4366,7 +4385,7 @@ img {
   background: var(--paper);
 }
 
-/* ===== The Experiences Collection ===== */
+/* ===== 09. Experiences /experiences and /experiences/[slug] ===== */
 .experiences-index { background: var(--paper); }
 .experiences-intro { max-width: 1280px; margin: 0 auto; padding: clamp(5rem, 11vw, 10rem) var(--page-gutter) clamp(4rem, 8vw, 7rem); }
 .experiences-intro__brand, .experiences-card__copy > span, .experience-detail__banner p, .experience-detail__eyebrow, .experience-included > div > p, .experience-breadcrumb, .experiences-catalog__bar { font-family: var(--sans); font-size: .65rem; font-weight: 500; letter-spacing: .19em; text-transform: uppercase; }
@@ -4737,7 +4756,7 @@ img {
   color: var(--paper);
 }
 
-/* ===== International press index ===== */
+/* ===== 10. Press /press: International press index ===== */
 .press-index__heading {
   padding-bottom: clamp(3rem, 6vw, 5rem);
 }
