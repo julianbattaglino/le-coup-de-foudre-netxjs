@@ -1,0 +1,314 @@
+{
+  "intro": {
+    "title": "Eighteen rare moments",
+    "text": "Some places open only to those who know how to look; some gestures are passed on in a whisper; some materials keep the memory of hands. A collection of rare moments, to be lived the way one leafs through a travel journal — slowly, intensely.",
+    "regions": [
+      {
+        "title": "Paris",
+        "text": "Paris does not reveal itself to visitors; it whispers. Behind its carriage doors live workshops, archives and salons where time seems to have stopped just for you."
+      },
+      {
+        "title": "South of France",
+        "text": "Beneath the light that dazzled the painters, the South hides workshops where fire, clay and metal are still worked the way one writes a poem."
+      },
+      {
+        "title": "Buenos Aires",
+        "text": "A city to be danced, told and dreamed: melancholic and passionate, European and deeply Argentine."
+      }
+    ]
+  },
+  "experiences": [
+    {
+      "number": "01",
+      "slug": "drouot-secret-theatre-of-objects",
+      "region": "Paris",
+      "title": "Drouot, the Secret Theatre of Objects",
+      "location": "Paris · Hôtel Drouot",
+      "format": "Private visit",
+      "host": "An auction insider",
+      "image": "/images/experiences/1-paris.png",
+      "description": "Since its doors opened on 1 June 1852, Hôtel Drouot has been the stage of Paris's great sales — from Delacroix's studio in 1864 to Maupassant's belongings in 1893. Today, sixteen rooms still hum to the soft fall of the hammer. An insider guides you among forgotten paintings, family jewels and furniture heavy with stories, each waiting for the one who will give it a new life.",
+      "included": [
+        "Private guided visit of the Drouot sale rooms",
+        "An auction insider dedicated to your party",
+        "Behind-the-scenes insight into how the sales work"
+      ]
+    },
+    {
+      "number": "02",
+      "slug": "flea-market-hunting-for-time",
+      "region": "Paris",
+      "title": "The Flea Market — Hunting for Time",
+      "location": "Saint-Ouen",
+      "format": "Private visit",
+      "host": "An antique dealer",
+      "image": "/images/experiences/2-paris.png",
+      "description": "After 1870, Paris's ragpickers settled just beyond the city walls; in 1920, Romain Vernaison rented out the first wooden stalls on his land, and the Puces were born. Alongside an antique dealer, wander the alleys of Paul Bert and Serpette, run a hand over an 18th-century commode, pause before a 1950s lamp — and perhaps leave with a fragment of history.",
+      "included": [
+        "Private guided stroll through the Paul Bert and Serpette markets",
+        "An antique dealer as your personal guide",
+        "An expert eye on furniture, lighting and vintage pieces"
+      ]
+    },
+    {
+      "number": "03",
+      "slug": "archives-haute-couture-house",
+      "region": "Paris",
+      "title": "The Archives of a Haute Couture House",
+      "location": "Paris",
+      "format": "Private visit",
+      "host": "A member of the house",
+      "image": "/images/experiences/3-paris.png",
+      "description": "Haute couture was born in Paris in 1858, when Charles Frederick Worth opened his house on rue de la Paix and began signing his gowns like works of art. In the hushed silence of a couture house's reserves, a member of the house lifts the veil: original sketches, workshop toiles, delicate embroideries — every stitch tells of hours of patience, every silhouette of an era.",
+      "included": [
+        "Private visit of a couture house's archives",
+        "Guided by a member of the house",
+        "Viewing of original sketches, toiles, embroideries and historic creations"
+      ]
+    },
+    {
+      "number": "04",
+      "slug": "archives-high-jewellery-house",
+      "region": "Paris",
+      "title": "The Archives of a High Jewellery House",
+      "location": "Place Vendôme",
+      "format": "Private visit",
+      "host": "A member of the house",
+      "image": "/images/experiences/4-paris.png",
+      "description": "Laid out by Jules Hardouin-Mansart for Louis XIV, Place Vendôme welcomed its first jeweller in 1893. Behind one of its doors, gouache designs, historic pieces and gems that have crossed the centuries reveal the birth of the most precious jewels.",
+      "included": [
+        "Private visit of a high jewellery house's archives",
+        "Guided by a member of the house",
+        "Gouache designs, historic pieces and precious stones",
+        "An introduction to the jewellers' craft"
+      ]
+    },
+    {
+      "number": "05",
+      "slug": "in-search-of-the-wedding-gown",
+      "region": "Paris",
+      "title": "In Search of the Wedding Gown",
+      "location": "Paris",
+      "format": "Private appointments",
+      "host": "A Parisian fashion expert",
+      "image": "/images/experiences/5-paris.png",
+      "description": "When Queen Victoria walked down the aisle in white satin and Honiton lace in 1840, she set a tradition that still shapes every bride's dream. With an expert in Parisian fashion, step into couture houses and confidential designers, touch lace, silk and embroidery, linger over an exceptional vintage piece... until that suspended moment in front of the mirror.",
+      "included": [
+        "A Parisian fashion expert at your side",
+        "Private appointments at couture houses and confidential designers",
+        "A selection that includes exceptional vintage pieces"
+      ]
+    },
+    {
+      "number": "06",
+      "slug": "inside-parisian-designers-atelier",
+      "region": "Paris",
+      "title": "Inside a Parisian Designer's Atelier",
+      "location": "Paris",
+      "format": "Private visit",
+      "host": "The designer",
+      "image": "/images/experiences/6-paris.png",
+      "description": "On 12 February 1947, in the salons of 30 avenue Montaigne, Christian Dior unveiled the collection the press called the New Look. Today, a fashion designer opens the doors of the atelier: a roll of fabric, a sketch pinned to the wall, the muffled sound of scissors, and the story of how a garment is born.",
+      "included": [
+        "Private visit of a Paris fashion designer's atelier",
+        "A conversation with the designer",
+        "Inspirations, materials and the making of a collection"
+      ]
+    },
+    {
+      "number": "07",
+      "slug": "fashion-day-parisian-way",
+      "region": "Paris",
+      "title": "A Fashion Day, the Parisian Way",
+      "location": "Paris",
+      "format": "Full day",
+      "host": "A personal fashion expert",
+      "image": "/images/experiences/7-paris.png",
+      "description": "In the 1770s, Rose Bertin — Marie-Antoinette's minister of fashion — dressed the court from her shop on rue Saint-Honoré. With an expert who knows the city like her own wardrobe, wander where others never go: private salons, young French designers, artisans' workshops and vintage boutiques found like secrets.",
+      "included": [
+        "A full day with your personal fashion expert",
+        "Access to private salons of the great houses",
+        "Young French designers and artisans' workshops",
+        "Hand-picked vintage boutiques"
+      ]
+    },
+    {
+      "number": "08",
+      "slug": "colour-at-your-fingertips",
+      "region": "Paris",
+      "title": "Colour at Your Fingertips — Colour Through Knitting",
+      "location": "Paris",
+      "format": "Private workshop",
+      "host": "An artisan",
+      "image": "/images/experiences/8-paris.png",
+      "description": "In 1839, the chemist Michel-Eugène Chevreul published his law of simultaneous contrast: a colour changes according to the colour beside it. Beside an artisan, discover the shades that light up your face, compose your own palette among fine wools and precious yarns — then let the needles turn colour into material.",
+      "included": [
+        "Private session with an artisan",
+        "Personal colour analysis",
+        "Your own palette composed among fine wools and yarns",
+        "A knitting session to bring your palette to life"
+      ]
+    },
+    {
+      "number": "09",
+      "slug": "art-of-the-table",
+      "region": "Paris",
+      "title": "The Art of the Table, a French Elegance",
+      "location": "Paris",
+      "format": "Private session",
+      "host": "A tableware specialist",
+      "image": "/images/experiences/9-paris.png",
+      "description": "In 1756, under the patronage of Madame de Pompadour, the royal porcelain manufactory moved to Sèvres, and French tables began to glow with soft-paste blues and gilding. A specialist shares the codes, customs and little stories of the French table that turn a meal into a ceremony.",
+      "included": [
+        "Private session with a specialist of the French table",
+        "The codes and customs of laying a table",
+        "Stories behind linen, silverware and porcelain"
+      ]
+    },
+    {
+      "number": "10",
+      "slug": "floral-masterclass-secret-garden",
+      "region": "Paris",
+      "title": "A Floral Masterclass in a Secret Garden",
+      "location": "Paris · A secret garden",
+      "format": "Masterclass",
+      "host": "An exceptional florist",
+      "image": "/images/experiences/10-paris.png",
+      "description": "For Empress Joséphine's roses at Malmaison, Pierre-Joseph Redouté painted the plates of Les Roses. In a hidden garden far from the bustle of the city, an exceptional florist teaches you to listen to the flowers of the season — choose a stem, harmonise the colours, and leave with your arms full of spring.",
+      "included": [
+        "Floral masterclass in a hidden Paris garden",
+        "Guided by an exceptional florist",
+        "Seasonal flowers",
+        "Your own bouquet to take home"
+      ]
+    },
+    {
+      "number": "11",
+      "slug": "haute-couture-chocolate-tasting",
+      "region": "Paris",
+      "title": "A Haute Couture Chocolate Tasting",
+      "location": "Paris",
+      "format": "Private tasting",
+      "host": "An exceptional chocolatier",
+      "image": "/images/experiences/11-paris.png",
+      "description": "Chocolate reached the French court with Anne of Austria in 1615. In the atelier of an exceptional chocolatier, cocoa is worked like a precious fabric: a ganache as fine as silk, a praline that cracks like a perfect pleat, from bean to pastry.",
+      "included": [
+        "Private tasting in the chocolatier's atelier",
+        "A journey from bean to pastry",
+        "Ganaches, pralines and signature creations"
+      ]
+    },
+    {
+      "number": "12",
+      "slug": "roller-dance-grace-in-motion",
+      "region": "Paris",
+      "title": "Roller Dance, Grace in Motion",
+      "location": "Paris",
+      "format": "Private lesson",
+      "host": "A fashion-show dancer",
+      "image": "/images/experiences/12-paris.png",
+      "description": "In 1863, the American James Plimpton patented the four-wheel quad skate. Guided by a dancer who lit up the shows of a great fashion house, learn to glide, to turn, to let the music carry every movement — a joyful, elegant interlude where Paris is lived on eight wheels.",
+      "included": [
+        "Private roller dance session",
+        "Taught by a dancer from a great fashion house's shows",
+        "Glides, turns and choreography set to music"
+      ]
+    },
+    {
+      "number": "13",
+      "slug": "biot-breath-and-glass",
+      "region": "South of France",
+      "title": "Biot — Breath and Glass",
+      "location": "Biot · Côte d’Azur",
+      "format": "Private visit",
+      "host": "A master glassblower",
+      "image": "/images/experiences/experience-13.jpg",
+      "description": "For centuries Biot was a village of potters; glass only arrived in 1956, when the engineer and ceramist Éloi Monod founded La Verrerie de Biot and turned a flaw into a signature: the bubble trapped in the glass. In the workshop of an internationally renowned master glassblower, the furnace glows, the blowpipe turns, and from a single breath a form is born.",
+      "included": [
+        "Private visit of a master glassblower's workshop",
+        "Live glassblowing at the furnace",
+        "A meeting with an internationally renowned artist"
+      ]
+    },
+    {
+      "number": "14",
+      "slug": "vallauris-picasso-footsteps",
+      "region": "South of France",
+      "title": "Vallauris — In Picasso's Footsteps",
+      "location": "Vallauris · Côte d’Azur",
+      "format": "Private visit",
+      "host": "Picasso & ceramics",
+      "image": "/images/experiences/experience-14.jpg",
+      "description": "Clay has been shaped here since Antiquity. After the war, Picasso set his hands on the clay of the Madoura workshop and stayed for years. Then, in a ceramist's workshop, the wheel comes alive and the glazes reveal their colours, as on the very first day.",
+      "included": [
+        "Visit of the Musée national Picasso and its chapel, La Guerre et la Paix",
+        "Visit of a ceramist's workshop",
+        "The potter's wheel and glazes at work"
+      ]
+    },
+    {
+      "number": "15",
+      "slug": "goldsmiths-atelier-invitation-only",
+      "region": "South of France",
+      "title": "The Goldsmith's Atelier, by Invitation Only",
+      "location": "Aix-en-Provence",
+      "format": "By invitation",
+      "host": "The atelier's artisans",
+      "image": "/images/experiences/experience-15.jpg",
+      "description": "In 1956, Picasso asked this Aix atelier — founded by a great-grandson of Victor Hugo — to translate his ceramic plates into silver. Behind a discreet door that opens only by invitation, the hammer sings, the chisel draws and the gold awakens: gestures handed down from generation to generation.",
+      "included": [
+        "Private visit of an atelier that opens only by invitation",
+        "Hammering and chasing at the bench",
+        "Craft handed down through generations"
+      ]
+    },
+    {
+      "number": "16",
+      "slug": "buenos-aires-jean-michel-frank",
+      "region": "Buenos Aires",
+      "title": "The Buenos Aires of Jean-Michel Frank",
+      "location": "Buenos Aires · Recoleta",
+      "format": "Private tour",
+      "host": "Design & decoration",
+      "image": "/images/experiences/experience-16.jpg",
+      "description": "He made restraint a luxury: shagreen, parchment, straw marquetry. In 1940, fleeing the war, the great Parisian decorator Jean-Michel Frank reached Buenos Aires. A private route sees the city through his eyes, from Recoleta's avenues to the residences that housed his furniture.",
+      "included": [
+        "Private tour on the trail of Jean-Michel Frank",
+        "The elegant avenues of Recoleta where he lived",
+        "Residences of the porteño aristocracy that housed his furniture"
+      ]
+    },
+    {
+      "number": "17",
+      "slug": "meeting-porteno-fashion-designers",
+      "region": "Buenos Aires",
+      "title": "Meeting the Porteño Fashion Designers",
+      "location": "Buenos Aires",
+      "format": "Private visits",
+      "host": "A fashion & design expert",
+      "image": "/images/experiences/experience-17.jpg",
+      "description": "In 1914, Harrods opened on Calle Florida its only branch outside Britain — proof of how closely Buenos Aires followed the fashions of Europe. A century later, the city sews, embroiders and invents in its own voice. With our host, step into the ateliers of young Argentine designers: hand-worked leather, wools from the high plateaus, criollo heritage and contemporary daring.",
+      "included": [
+        "Our host, an expert in fashion and design, at your side",
+        "Visits to the ateliers of young Argentine designers",
+        "Leather, wool and craft seen at the source"
+      ]
+    },
+    {
+      "number": "18",
+      "slug": "new-guard-argentine-gastronomy",
+      "region": "Buenos Aires",
+      "title": "The New Guard of Argentine Gastronomy",
+      "location": "Buenos Aires",
+      "format": "Curated tables",
+      "host": "Contemporary Argentine cuisine",
+      "image": "/images/experiences/experience-18.jpg",
+      "description": "In 1853, the French agronomist Michel Aimé Pouget brought Malbec cuttings to Mendoza. Today a generation of young chefs is reinventing the country's flavours: produce from Patagonia to the Puna, forgotten vegetables, embers raised to an art. One table after another, a cuisine d'auteur that tells the story of an immense country.",
+      "included": [
+        "A curated selection of tables by Argentina's new generation of chefs",
+        "Produce from Patagonia to the Puna",
+        "Great wines from Mendoza and Salta"
+      ]
+    }
+  ]
+}
