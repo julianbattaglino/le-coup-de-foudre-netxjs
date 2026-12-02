@@ -1,5 +1,5 @@
-import HeaderFullScreen2 from "../components/full-screen-header2";
-import FooterSecondary from "../components/footer-secondary";
+import MainMenu from "../components/main-menu";
+import FooterMain from "../components/footer-main";
 import JourneyMap from "../components/journey-map";
 
 export const metadata = {
@@ -10,9 +10,9 @@ export const metadata = {
 export default function JourneyMapLocalPage() {
   return (
     <div className="journey-page">
-      <HeaderFullScreen2 />
+      <MainMenu />
       <JourneyMap sourceMode="local" />
-      <FooterSecondary />
+      <FooterMain />
     </div>
   );
 }

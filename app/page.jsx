@@ -1,6 +1,6 @@
-import HomeHeader from "./components/full-screen-header2";
+import MainMenu from "./components/main-menu";
 import Link from "next/link";
-import FooterSecondary from "./components/footer-secondary";
+import FooterMain from "./components/footer-main";
 import ScrollMotion from "./components/scroll-motion";
 import HomeTextsExperienceSlider from "./components/home-texts/experience-slider";
 import Home3PressPreview from "./components/press-preview";
@@ -14,7 +14,7 @@ export const metadata = {
 export default function HomeTextsPage() {
   return (
     <ScrollMotion className="editorial-page">
-      <HomeHeader />
+      <MainMenu />
       <main>
         <section
           className="editorial-hero editorial-hero--home"
@@ -187,7 +187,7 @@ export default function HomeTextsPage() {
           </Link>
         </section>
       </main>
-      <FooterSecondary />
+      <FooterMain />
     </ScrollMotion>
   );
 }

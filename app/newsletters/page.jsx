@@ -1,6 +1,6 @@
 import { getNewsletters } from '../lib/mailchimp';
-import HomeHeader from "../components/full-screen-header2";
-import FooterSecondary from "../components/footer-secondary";
+import MainMenu from "../components/main-menu";
+import FooterMain from "../components/footer-main";
 import NewsletterGrid from '../components/newsletters/NewsletterGrid';
 
 export const revalidate = 3600;
@@ -22,7 +22,7 @@ export default async function NewslettersPage() {
 
   return (
     <main className="newsletters-page">
-      <HomeHeader />
+      <MainMenu />
       <section className="newsletters" aria-labelledby="newsletters-heading">
         <div className="container newsletters__container">
           <h1 id="newsletters-heading">Our Newsletters</h1>
@@ -30,7 +30,7 @@ export default async function NewslettersPage() {
           <NewsletterGrid newsletters={newsletters} />
         </div>
       </section>
-      <FooterSecondary />
+      <FooterMain />
     </main>
   );
 }

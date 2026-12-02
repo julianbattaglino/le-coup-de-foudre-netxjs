@@ -1,5 +1,5 @@
-import HomeHeader from "../components/full-screen-header2";
-import FooterSecondary from "../components/footer-secondary";
+import MainMenu from "../components/main-menu";
+import FooterMain from "../components/footer-main";
 import ScrollMotion from "../components/scroll-motion";
 
 export const metadata = {
@@ -30,7 +30,7 @@ const founders = [
 export default function AboutUsPage() {
   return (
     <ScrollMotion className="editorial-page editorial-page--about">
-      <HomeHeader />
+      <MainMenu />
       <main>
         <section className="about-hero" aria-labelledby="about-title">
           <div data-enter>
@@ -85,7 +85,7 @@ export default function AboutUsPage() {
           </a>
         </section>
       </main>
-      <FooterSecondary />
+      <FooterMain />
     </ScrollMotion>
   );
 }

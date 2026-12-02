@@ -1,6 +1,6 @@
 import destinationsData from "../../data/destinations.json";
-import HeaderFullScreen2 from "../components/full-screen-header2";
-import FooterSecondary from "../components/footer-secondary";
+import MainMenu from "../components/main-menu";
+import FooterMain from "../components/footer-main";
 import ScrollMotion from "../components/scroll-motion";
 import DestinationList from "./destination-list";
 
@@ -14,9 +14,9 @@ export default function DestinationsPage() {
   return (
     <ScrollMotion className="destination-motion">
       <div id="top">
-        <HeaderFullScreen2 />
+        <MainMenu />
         <DestinationList destinations={destinationsData.destinations} />
-        <FooterSecondary />
+        <FooterMain />
       </div>
     </ScrollMotion>
   );

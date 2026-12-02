@@ -1,6 +1,6 @@
 import pressData from "../../data/press.json";
-import HeaderFullScreen2 from "../components/full-screen-header2";
-import FooterSecondary from "../components/footer-secondary";
+import MainMenu from "../components/main-menu";
+import FooterMain from "../components/footer-main";
 import ScrollMotion from "../components/scroll-motion";
 import PressGrid from "./press-grid";
 
@@ -14,9 +14,9 @@ export default function PressPage() {
   return (
     <ScrollMotion className="destination-motion press-motion">
       <div id="top">
-        <HeaderFullScreen2 />
+        <MainMenu />
         <PressGrid articles={pressData.articles} />
-        <FooterSecondary />
+        <FooterMain />
       </div>
     </ScrollMotion>
   );

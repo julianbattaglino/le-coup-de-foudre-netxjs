@@ -1,5 +1,5 @@
-import HeaderFullScreen2 from '../components/full-screen-header2';
-import FooterSecondary from '../components/footer-secondary';
+import MainMenu from '../components/main-menu';
+import FooterMain from '../components/footer-main';
 import ContactForm from '../components/contact-form';
 
 export const metadata = {
@@ -10,7 +10,7 @@ export const metadata = {
 export default function ContactUsPage() {
   return (
     <div className="contact-page">
-      <HeaderFullScreen2 />
+      <MainMenu />
       <main>
         <section className="contact-hero" aria-labelledby="contact-title">
           <div className="contact-hero__content">
@@ -46,7 +46,7 @@ export default function ContactUsPage() {
           </div>
         </section>
       </main>
-      <FooterSecondary />
+      <FooterMain />
     </div>
   );
 }

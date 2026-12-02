@@ -2,8 +2,8 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ViewTransition } from "react";
 import destinationsData from "../../../../data/destinations.json";
-import HeaderFullScreen2 from "../../../components/full-screen-header2";
-import FooterSecondary from "../../../components/footer-secondary";
+import MainMenu from "../../../components/main-menu";
+import FooterMain from "../../../components/footer-main";
 import ScrollMotion from "../../../components/scroll-motion";
 import DestinationNavigation from "../../../components/destinations/DestinationNavigation";
 
@@ -289,10 +289,10 @@ export default async function DestinationPage({ params }) {
     return (
       <ScrollMotion className="destination-motion">
         <div id="top">
-          <HeaderFullScreen2 />
+          <MainMenu />
           <DestinationNavigation items={proposalNavigation} />
           <ProposalReplica proposal={destination.proposal} destination={destination} />
-          <FooterSecondary />
+          <FooterMain />
         </div>
       </ScrollMotion>
     );
@@ -303,7 +303,7 @@ export default async function DestinationPage({ params }) {
   return (
     <ScrollMotion className="destination-motion">
       <div id="top">
-        <HeaderFullScreen2 />
+        <MainMenu />
         <main className="destination-page journey-page">
           <JourneyHero data={destination} journey={journey} />
           <AtAGlance journey={journey} />
@@ -314,7 +314,7 @@ export default async function DestinationPage({ params }) {
           </div>
           <Stay stay={journey.stay} />
         </main>
-        <FooterSecondary />
+        <FooterMain />
       </div>
     </ScrollMotion>
   );

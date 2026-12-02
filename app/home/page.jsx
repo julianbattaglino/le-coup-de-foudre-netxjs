@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import FoilCard from "../components/foil-card";
-import FooterSecondary from "../components/footer-secondary";
-import HomeHeader from "../components/full-screen-header2";
+import FooterMain from "../components/footer-main";
+import MainMenu from "../components/main-menu";
 import ScrollMotion from "../components/scroll-motion";
 import pressData from "../../data/press.json";
 
@@ -33,7 +33,7 @@ function Place({ id, label, title, image, href, action, children }) {
 
 export default function Home() {
   const press = [...pressData.articles].sort((a, b) => b.year - a.year).slice(0, 4);
-  return <ScrollMotion className="home-proposal"><HomeHeader /><main>
+  return <ScrollMotion className="home-proposal"><MainMenu /><main>
     <section className="home-proposal__hero" aria-labelledby="home-title"><div className="home-proposal__hero-copy" data-enter><p>Le Coup de Foudre · Paris</p><h1 id="home-title">Bespoke experiences and hospitality in France</h1><span>An experience and hospitality agency based in Paris. Private experiences through French savoir-faire, from Paris to the South of France.</span><Link href="#conversation" className="home-proposal__button home-proposal__button--light">Begin a conversation</Link></div></section>
     <section className="home-proposal__introduction" aria-labelledby="introduction-title"><p>Introduction</p><div><h2 id="introduction-title">France is our home, and the heart of what we do.</h2><p>Le Coup de Foudre is an experience and hospitality agency based in Paris, founded by Clément Le Coz and Justina Socas.</p><p>Above all in Paris and the South of France, we curate bespoke journeys around fashion, interior design, art, craftsmanship and savoir-faire, opening the doors of showrooms, ateliers, galleries and private collections. Each journey is designed for the people who will live it, and no two are ever alike.</p><p>In Argentina, our knowledge runs just as deep. Justina comes from one of the pioneer families of Patagonia and from a family of professional polo players, and the world of the estancias is her own.</p></div></section>
     <section className="home-proposal__collection" id="experiences"><div className="home-proposal__heading"><p>Our savoir-faire</p><h2>Experiences</h2></div><Cards items={experiences} /></section>
@@ -43,5 +43,5 @@ export default function Home() {
     <section className="home-proposal__destinations"><p>Paris · Provence · The Riviera · Champagne · Burgundy · Bordeaux</p><h2>Where we take you</h2><Link href="/destinations" className="home-proposal__button">See all destinations</Link></section>
     <section className="home-proposal__press"><div className="home-proposal__heading"><p>In the press</p><h2>In the pages of the world’s journals</h2></div><div className="home-proposal__press-row">{press.map((article) => <FoilCard className="home-proposal__press-card" key={article.id}><a href={article.url} target="_blank" rel="noreferrer"><Image src={article.image} alt={article.imageAlt} fill unoptimized style={{ objectFit: article.imageFit === "contain" ? "contain" : "cover" }} /><span>{article.publication} · {article.year}</span></a></FoilCard>)}</div><Link href="/press" className="home-proposal__button">Explore all press</Link></section>
     <section className="home-proposal__conversation" id="conversation"><p>Begin a conversation</p><h2>Tell us what draws you to France.</h2><Link href="/contact-us" className="home-proposal__button home-proposal__button--light">Contact us</Link></section>
-  </main><FooterSecondary /></ScrollMotion>;
+  </main><FooterMain /></ScrollMotion>;
 }
