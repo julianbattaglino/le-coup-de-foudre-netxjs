@@ -1,0 +1,56 @@
+{
+  "page": {
+    "eyebrow": "Hospitality · Paris · First apartment, March 2027",
+    "title": "The Apartments. A collection in the making.",
+    "intro": "Our first Paris apartment opens in March 2027: the beginning of a collection shaped by hand with French savoir-faire, in the image of our agency.",
+    "introduction": {
+      "eyebrow": "Our own doors",
+      "title": "For years, we have opened the doors of ateliers, showrooms and private collections to our guests. Now we are opening our own.",
+      "text": "Our first apartment, ready in March 2027, is the beginning of a project close to our hearts: a collection of Paris apartments, created in the same spirit as our journeys, with time, with care, and with the people whose craft we admire."
+    },
+    "craftsmanship": {
+      "eyebrow": "Savoir-faire, behind every wall",
+      "title": "Nothing taken from a catalogue.",
+      "paragraphs": [
+        "Each apartment will be a work of French savoir-faire. For the first one, until March 2027, we are working alongside artisans, from woodwork to textiles, from furniture to the smallest details, to create interiors that reflect who we are: a love of beautiful things, an eye for the singular, and the art of living à la française.",
+        "Everything has a story, and often a name behind it."
+      ],
+      "crafts": ["Woodwork", "Upholstery", "Textiles"]
+    },
+    "included": {
+      "eyebrow": "What a stay will include",
+      "title": "An insider’s Paris, from the moment you arrive.",
+      "items": [
+        { "title": "Hotel-style service", "text": "For a few nights or a longer pied-à-terre." },
+        { "title": "Our concierge", "text": "The address book we have built over the years." },
+        { "title": "Our personal list", "text": "Things to do, with the reservations to go with them." },
+        { "title": "Curated experiences", "text": "Privileged access to our journeys through Paris." }
+      ]
+    },
+    "timeline": {
+      "eyebrow": "Follow the work",
+      "title": "From the ateliers to the finishing touches.",
+      "items": [
+        { "label": "Now", "title": "The first apartment takes shape", "text": "Artisans and ateliers are shaping it by hand, down to the last detail." },
+        { "label": "March 2027", "title": "Our first apartment opens", "text": "The first guests settle in." },
+        { "label": "Next", "title": "The collection grows", "text": "More apartments will follow, each with its own story." }
+      ]
+    },
+    "callout": {
+      "title": "Be among the first to stay.",
+      "text": "Join us to follow the making of the collection, and hear first when our first apartment opens in March 2027."
+    }
+  },
+  "apartments": [
+    {
+      "slug": "first-paris-apartment",
+      "title": "First Paris apartment",
+      "city": "Paris",
+      "status": "First apartment · March 2027",
+      "cardTitle": "Our first Paris apartment opens in March 2027, the beginning of a collection.",
+      "cardText": "The artisans and ateliers we work with are shaping it by hand, with the same savoir-faire we open to our guests, so that it feels like an extension of the agency itself. More apartments will follow, each with its own story.",
+      "detailText": "When the doors open, each stay will come with a hotel-style service and our concierge: the insider’s Paris we have built over the years, from the tables worth booking to the ateliers, galleries and fashion addresses only insiders know.",
+      "imageLabel": "Apartment in the making"
+    }
+  ]
+}
