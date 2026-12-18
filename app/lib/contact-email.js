@@ -84,7 +84,8 @@ export async function sendContactEmail(payload) {
     auth: { user, pass },
   });
 
-  await transporter.sendMail({
+  try {
+    await transporter.sendMail({
     from,
     to,
     replyTo: { name, address: email },
@@ -101,7 +102,18 @@ export async function sendContactEmail(payload) {
       path: path.join(process.cwd(), 'public/images/logo-black.png'),
       cid: 'le-coup-de-foudre-logo',
     }],
-  });
+    });
+  } catch (error) {
+    // Keep credentials and message content out of logs; SMTP response helps diagnose delivery failures.
+    console.error('Contact email delivery failed:', {
+      code: error.code,
+      command: error.command,
+      responseCode: error.responseCode,
+      response: error.response,
+      message: error.message,
+    });
+    throw error;
+  }
 
   return { success: true };
 }
