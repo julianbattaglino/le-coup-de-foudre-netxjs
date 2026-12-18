@@ -67,7 +67,10 @@ export async function sendContactEmail(payload) {
   const user = process.env.SMTP_USER?.trim();
   const pass = process.env.SMTP_PASS;
   const from = process.env.SMTP_FROM?.trim() || user;
-  const to = process.env.CONTACT_EMAIL?.trim() || 'contact@lecoupdefoudre-paris.com';
+  const to = (process.env.CONTACT_EMAIL?.trim() || 'contact@lecoupdefoudre-paris.com')
+    .split(',')
+    .map((address) => address.trim())
+    .filter(Boolean);
 
   if (!host || !Number.isInteger(port) || !user || !pass) {
     console.error('Missing SMTP contact form configuration');

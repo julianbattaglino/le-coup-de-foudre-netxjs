@@ -9,8 +9,8 @@ SMTP_USER=your-smtp-username
 SMTP_PASS=your-smtp-password
 # Optional: defaults to SMTP_USER
 SMTP_FROM="Le Coup de Foudre <hello@your-domain.com>"
-# Optional: defaults to contact@lecoupdefoudre-paris.com
-CONTACT_EMAIL=contact@lecoupdefoudre-paris.com
+# Optional: comma-separated recipients; defaults to contact@lecoupdefoudre-paris.com
+CONTACT_EMAIL=clement@lecoupdefoudre-paris.com,contact@lecoupdefoudre-paris.com
 ```
 
 Use port `465` for an SMTP provider that requires implicit TLS; port `587` uses STARTTLS. Credentials must never use a `NEXT_PUBLIC_` prefix or be committed.

@@ -49,7 +49,7 @@ SMTP_PORT=587
 SMTP_USER=
 SMTP_PASS=
 SMTP_FROM=                 # optional; defaults to SMTP_USER
-CONTACT_EMAIL=             # optional; defaults to contact@lecoupdefoudre-paris.com
+CONTACT_EMAIL=             # optional; comma-separated recipients, defaults to contact@lecoupdefoudre-paris.com
 ```
 
 Port 465 automatically uses secure SMTP; other ports use the transporter default. The contact route explicitly uses the Node.js runtime because Nodemailer requires it.
@@ -130,7 +130,7 @@ SMTP_PORT=587
 SMTP_USER=
 SMTP_PASS=
 SMTP_FROM=                 # opcional; por defecto SMTP_USER
-CONTACT_EMAIL=             # opcional; por defecto contact@lecoupdefoudre-paris.com
+CONTACT_EMAIL=             # opcional; destinatarios separados por comas, por defecto contact@lecoupdefoudre-paris.com
 ```
 
 Con el puerto 465 se utiliza SMTP seguro automáticamente. La ruta de contacto usa runtime Node.js porque Nodemailer lo necesita.
